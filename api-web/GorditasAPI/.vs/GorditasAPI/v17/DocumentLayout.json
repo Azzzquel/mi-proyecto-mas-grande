@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\models\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\models\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\models\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|c:\\users\\azael\\onedrive\\desktop\\gorditasapi\\gorditasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95BF2461-0307-4AE3-8C44-80018AAD9B94}|GorditasAPI\\GorditasAPI.csproj|solutionrelative:gorditasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "GorditasAPI\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwCsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:29:20.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\PedidoDTO.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Models\\PedidoDTO.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\PedidoDTO.cs",
+              "RelativeToolTip": "GorditasAPI\\Models\\PedidoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:25:55.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetallePedido.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\DetallePedido.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Models\\DetallePedido.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\DetallePedido.cs",
+              "RelativeToolTip": "GorditasAPI\\Models\\DetallePedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:23:24.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\Pedido.cs",
+              "RelativeToolTip": "GorditasAPI\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:22:30.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "GorditasAPI\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:03:11.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Program.cs",
+              "RelativeToolTip": "GorditasAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T03:58:41.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GorditasAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T03:56:57.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "GorditasAPI\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\Models\\Producto.cs",
+              "RelativeToolTip": "GorditasAPI\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T03:54:48.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "GorditasAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\azael\\OneDrive\\Desktop\\GorditasAPI\\GorditasAPI\\appsettings.json",
+              "RelativeToolTip": "GorditasAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T03:50:52.265Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
